@@ -2,6 +2,22 @@
 
 A local, multi-profile browser manager for macOS and Windows. No account, no cloud, no profile limit.
 
+## Download
+
+| System | Download |
+|---|---|
+| macOS 13 or later, Apple Silicon and Intel | [**Download for macOS**](https://github.com/ahmadwd/ProfileDock/releases/latest/download/ProfileDock-Installer.dmg) |
+| Windows 10 or 11, 64-bit | [**Download for Windows**](https://github.com/ahmadwd/ProfileDock/releases/latest/download/ProfileDock-Setup.exe) |
+
+Install [Google Chrome](https://www.google.com/chrome/) first. ProfileDock uses it to open profiles. The Windows version has not been tested on a real PC yet.
+
+The installers are not signed with a paid developer certificate, so your system will probably warn you the first time. Continue only if you downloaded the file from this repository and trust it.
+
+- **macOS:** drag ProfileDock to Applications and open it. If it is blocked, go to System Settings > Privacy & Security and click Open Anyway.
+- **Windows:** in the warning, click More info, then Run anyway.
+
+All versions and checksums are on the [Releases page](https://github.com/ahmadwd/ProfileDock/releases).
+
 ## Commands
 
 | Command | What it does |
