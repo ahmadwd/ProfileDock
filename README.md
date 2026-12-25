@@ -80,5 +80,5 @@ POST   /proxies/:id/check        GET  /groups    GET /status
 ## Known limits
 
 - Masking is done with scripts, not a modified Chromium. Determined sites can detect it, and font masking is basic.
-- A custom Chromium build like Incogniton is a separate project. ProfileDock uses the real Google Chrome on this Mac, which looks like a normal browser and can play Widevine video.
+- ProfileDock uses the real Google Chrome on this Mac, which looks like a normal browser and can play Widevine video.
 - Chrome for Testing remains available as a fallback. It has no Widevine, so Netflix and similar services will not play.
